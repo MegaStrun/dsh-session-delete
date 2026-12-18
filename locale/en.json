@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete Session",
+    "description": "Adds a \"Delete conversation\" row to the sidebar session menu. Confirming removes the session from every list and its workspace immediately; closed sessions are wiped at once, while sessions opened during this run are recorded and physically purged automatically at the next restart. Running conversations must be stopped first."
+  }
+}

@@ -1,0 +1,6 @@
+# dsh-session-delete bundle patch：在 profile 里插入一行宿主插件。
+# 同一行带来同名的客户端插件（dsh.client.platform = web），
+# 浏览器半侧把「删除对话」注册进会话行「...」菜单，确认弹层注册进 shell.overlay。
+- insert:
+    - id: session-delete
+      name: dsh-session-delete

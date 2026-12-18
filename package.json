@@ -1,0 +1,47 @@
+{
+  "name": "dsh-session-delete",
+  "version": "0.2.0",
+  "private": true,
+  "description": "DeepSeek Harness 插件：在侧边栏会话行「...」菜单添加「删除对话」，确认后永久删除该会话的完整本地记录（对话日志、投影缓存），并从工作区登记中除名。Permanently delete one conversation from the sidebar menu: durable log, projection cache, and workspace accounting.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "delete",
+    "privacy"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-workspace"]
+    }
+  }
+}
